@@ -1,0 +1,127 @@
+{
+  "name": "Profile pictures",
+  "photos": [
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/Profilepictures_444339507696439/444339514363105.jpg",
+      "creation_timestamp": 1656520813,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "taken_timestamp": 1656520817
+            }
+          ]
+        }
+      },
+      "title": "Profile pictures"
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/Profilepictures_444339507696439/848704947259891.jpg",
+      "creation_timestamp": 1702357823,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "upload_ip": "74.135.189.15",
+              "taken_timestamp": 1702357825
+            }
+          ]
+        }
+      },
+      "title": "Profile pictures"
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/Profilepictures_444339507696439/1061437795986604.jpg",
+      "creation_timestamp": 1727820010,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "upload_ip": "72.131.84.223",
+              "taken_timestamp": 1727820012
+            }
+          ]
+        }
+      },
+      "title": "Profile pictures",
+      "description": "Spooky time!"
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/Profilepictures_444339507696439/1144123164384733.jpg",
+      "creation_timestamp": 1736899957,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "upload_ip": "72.131.84.223",
+              "taken_timestamp": 1736899959
+            }
+          ]
+        }
+      },
+      "title": "Profile pictures"
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/Profilepictures_444339507696439/1250296927100689.jpg",
+      "creation_timestamp": 1747367783,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "upload_ip": "72.131.84.223",
+              "taken_timestamp": 1747367786
+            }
+          ]
+        }
+      },
+      "title": "Profile pictures"
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/Profilepictures_444339507696439/1425022192961494.png",
+      "creation_timestamp": 1764221604,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "upload_ip": "72.131.84.223",
+              "taken_timestamp": 1764221607
+            }
+          ]
+        }
+      },
+      "title": "Profile pictures"
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/Profilepictures_444339507696439/1959183420913726.jpg",
+      "creation_timestamp": 1629579974,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "upload_ip": "184.59.55.186",
+              "taken_timestamp": 1629579976
+            }
+          ]
+        }
+      },
+      "title": "Profile pictures"
+    }
+  ],
+  "cover_photo": {
+    "uri": "this_profile's_activity_across_facebook/posts/media/Profilepictures_444339507696439/1425022192961494.png",
+    "creation_timestamp": 1764221604,
+    "media_metadata": {
+      "photo_metadata": {
+        "exif_data": [
+          {
+            "upload_ip": "72.131.84.223",
+            "taken_timestamp": 1764221607
+          }
+        ]
+      }
+    },
+    "title": "Profile pictures"
+  },
+  "last_modified_timestamp": 1764221607,
+  "description": ""
+}

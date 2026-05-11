@@ -1,0 +1,51 @@
+{
+  "facebook_editor": {
+    "responses": [
+      {
+        "title": "You answered a question about Wendy&#039;s",
+        "question_type": "Facebook Editor question type: Price range",
+        "timestamp": 1617930916
+      },
+      {
+        "title": "You answered a question about Walgreens",
+        "question_type": "Facebook Editor question type: Temporary service changes",
+        "timestamp": 1617930912
+      },
+      {
+        "title": "You answered a question about Miller Park Stadium - Suite 19",
+        "question_type": "Facebook Editor question type: Page category",
+        "timestamp": 1434159589
+      },
+      {
+        "title": "You answered a question about Kenosha Lakefront",
+        "question_type": "Facebook Editor question type: Page profile photo",
+        "timestamp": 1406178530
+      },
+      {
+        "title": "You answered a question about Kenosha Lakefront",
+        "question_type": "Facebook Editor question type: PAGE_NAME",
+        "timestamp": 1406178530
+      },
+      {
+        "title": "You answered a question about Petrified Springs Park",
+        "question_type": "Facebook Editor question type: Place duplicate",
+        "timestamp": 1406178521
+      },
+      {
+        "title": "You answered a question about Petrified Springs Park",
+        "question_type": "Facebook Editor question type: Page profile photo",
+        "timestamp": 1406178521
+      },
+      {
+        "title": "You answered a question about Petrified Springs Park",
+        "question_type": "Facebook Editor question type: Hours",
+        "timestamp": 1406178521
+      },
+      {
+        "title": "You answered a question about Petrified Springs Park",
+        "question_type": "Facebook Editor question type: Place duplicate",
+        "timestamp": 1406178521
+      }
+    ]
+  }
+}
